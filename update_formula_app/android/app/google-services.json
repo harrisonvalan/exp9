@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "917016406949",
+    "project_id": "persistence-storage",
+    "storage_bucket": "persistence-storage.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917016406949:android:a41a33f71d3359b275d64c",
+        "android_client_info": {
+          "package_name": "com.example.firestore_search_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy94Kz0tyVww0IlKg66Pye6BlozwozHbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
